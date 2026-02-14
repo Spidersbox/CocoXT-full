@@ -1,0 +1,1756 @@
+(footprint "Coco_Cart"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "J2"
+		(at 0 -0.754 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "29244d92-b941-42a6-9dc0-38952598285d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CoCo_Cart_Single"
+		(at 0 0.746 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8bc19e1b-f67e-4183-bf01-45ced0b26d93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe87c9d6-40bf-4eee-81b6-92950736344e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic , single row, 01x40"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f577056-3ad8-4687-be6f-e3ef409fae06")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 19.725 -32.639 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "27fa9111-06a2-4130-b3be-b2eea65a2b0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" connect roundrect
+		(at 27.305 -30.099 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "45d4df90-28fa-45e2-b64c-19a6c3ed19ea")
+	)
+	(pad "2" connect roundrect
+		(at 27.305 -30.099 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "a3e7d663-9009-4661-a815-e5064676c38c")
+	)
+	(pad "3" connect roundrect
+		(at 27.305 -27.559 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "c394df21-e8d1-45af-a195-51d32424f154")
+	)
+	(pad "4" connect roundrect
+		(at 27.305 -27.559 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "44582715-eaa9-426d-98fd-91413fb12038")
+	)
+	(pad "5" connect roundrect
+		(at 27.305 -25.019 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "ee64cf7f-c43f-4e37-ba42-4a85059d54e8")
+	)
+	(pad "6" connect roundrect
+		(at 27.305 -25.019 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "af0c1ded-74f3-44c8-a362-f174222a27e9")
+	)
+	(pad "7" connect roundrect
+		(at 27.305 -22.479 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "cf5b4ae4-05c4-4ac2-8dad-8b0b66c06025")
+	)
+	(pad "8" connect roundrect
+		(at 27.305 -22.479 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "78cbf80b-bc77-4a60-865f-ffae6b277298")
+	)
+	(pad "9" connect roundrect
+		(at 27.305 -19.939 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "7a714df2-5d7f-44dc-a564-41463e9ea0b2")
+	)
+	(pad "10" connect roundrect
+		(at 27.305 -19.939 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "d2ca0102-8465-4978-833f-d8785d692ffb")
+	)
+	(pad "11" connect roundrect
+		(at 27.305 -17.399 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "59c47ca4-b3a6-48a4-8b10-e257a97bb953")
+	)
+	(pad "12" connect roundrect
+		(at 27.305 -17.399 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "11566af7-2c94-4d75-ac8a-db91ebde37a6")
+	)
+	(pad "13" connect roundrect
+		(at 27.305 -14.859 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "318a9f11-134b-41a1-b76d-5c6de46b3d49")
+	)
+	(pad "14" connect roundrect
+		(at 27.305 -14.859 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "e904f5c3-f18c-42ad-9d71-d745def6e618")
+	)
+	(pad "15" connect roundrect
+		(at 27.305 -12.319 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "2f61af05-517f-4a94-9796-7fe8bd51a234")
+	)
+	(pad "16" connect roundrect
+		(at 27.305 -12.319 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "7ba644ff-d72f-4790-bd90-c0385bc72a14")
+	)
+	(pad "17" connect roundrect
+		(at 27.305 -9.779 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "c5edee18-7196-4d2a-96ab-22d7e8f5bb8f")
+	)
+	(pad "18" connect roundrect
+		(at 27.305 -9.779 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "b1b21b28-f990-4257-b0b5-d2bb0383d524")
+	)
+	(pad "19" connect roundrect
+		(at 27.305 -7.239 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "90408ea3-7124-476a-99bb-ef40e5d7058f")
+	)
+	(pad "20" connect roundrect
+		(at 27.305 -7.239 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "56322778-db06-4164-b017-77df107b8b60")
+	)
+	(pad "21" connect roundrect
+		(at 27.305 -4.699 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "f0ecff16-7489-424a-bdeb-a432ee0b027c")
+	)
+	(pad "22" connect roundrect
+		(at 27.305 -4.699 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "a3efa330-d485-4907-9df6-c620b8a6a58b")
+	)
+	(pad "23" connect roundrect
+		(at 27.305 -2.159 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "644c95ec-24c6-4874-9003-86d563023004")
+	)
+	(pad "24" connect roundrect
+		(at 27.305 -2.159 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "ab364e12-17bd-4af6-9225-1fb62ca25f4e")
+	)
+	(pad "25" connect roundrect
+		(at 27.305 0.381 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "843364c0-e2b1-4ed3-9d4d-2ec6a19085d6")
+	)
+	(pad "26" connect roundrect
+		(at 27.305 0.381 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "66ad994e-3e0f-4572-8c57-b385749d7aec")
+	)
+	(pad "27" connect roundrect
+		(at 27.305 2.921 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "8ae7d3b4-d0a0-4ce5-9555-da6bdce1a5b1")
+	)
+	(pad "28" connect roundrect
+		(at 27.305 2.921 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "69459d80-3b4f-4d0e-be95-0d42dafb86bb")
+	)
+	(pad "29" connect roundrect
+		(at 27.305 5.461 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "3df82328-a8ac-415c-990f-84ee962a51a6")
+	)
+	(pad "30" connect roundrect
+		(at 27.305 5.461 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "c15ad48d-c6ca-42b7-b94e-9890af235f94")
+	)
+	(pad "31" connect roundrect
+		(at 27.305 8.001 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "da003e49-17e2-4e38-96aa-f07a335257b4")
+	)
+	(pad "32" connect roundrect
+		(at 27.305 8.001 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "c124453e-cde1-44ca-ae17-5e12b3af4a6a")
+	)
+	(pad "33" connect roundrect
+		(at 27.305 10.541 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "9c310031-bf81-43ee-b242-ecc2a55a232c")
+	)
+	(pad "34" connect roundrect
+		(at 27.305 10.541 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "5b36216f-dfe2-45c7-af73-ade5a7b18ab5")
+	)
+	(pad "35" connect roundrect
+		(at 27.305 13.081 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "90a9d6e4-7a4c-4d82-ba4d-346d1a51b66a")
+	)
+	(pad "36" connect roundrect
+		(at 27.305 13.081 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "7c5849db-6bbd-4535-baed-0b99c63710e3")
+	)
+	(pad "37" connect roundrect
+		(at 27.305 15.621 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "efd0f408-8065-447c-907c-6f75f543e8cc")
+	)
+	(pad "38" connect roundrect
+		(at 27.305 15.621 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "a0efb59a-69a8-430d-a6d4-bd4fb9fb5f8c")
+	)
+	(pad "39" connect roundrect
+		(at 27.305 18.161 270)
+		(size 1.5 10)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "5569850f-2c9a-4c2d-8d40-ff6524659cbe")
+	)
+	(pad "40" connect roundrect
+		(at 27.305 18.161 270)
+		(size 1.5 10)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "f3c2a98a-f2a3-4586-9b0d-2396ce0c18a1")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "a9a248a7-5f17-435b-9030-8c4b396cf45d")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 21.971 20.701) (xy 22.000928 18.912921) (xy 32.017428 18.912921) (xy 31.9875 20.701)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "a4487dd0-b66d-4bf0-875c-e63ee4209cbc")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 21.972562 -30.853568) (xy 21.971 -32.639) (xy 31.9875 -32.639) (xy 31.989062 -30.853568)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "7e3b1955-e628-4185-a2da-79282ca08427")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.200977 4.697436) (xy 22.233959 3.674992) (xy 31.996459 3.674992) (xy 31.963477 4.697436)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "17340a78-34f6-4a57-b363-9a780fa5e2bd")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.201397 7.233375) (xy 22.233959 6.225605) (xy 31.996459 6.225605) (xy 31.963897 7.233375)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "fbfaa9e7-fd5d-454d-9cee-96b1a2068105")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.202371 -23.240745) (xy 22.246316 -24.257074) (xy 32.008816 -24.257074) (xy 31.973168 -23.245277)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "b0344202-d907-435c-b6f1-c7dbd11333d6")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.215367 -5.449264) (xy 22.236838 -6.479853) (xy 31.999338 -6.479853) (xy 31.977867 -5.449264)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "67bb6c83-3448-4689-ad0b-add79c296d3d")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.218548 14.855149) (xy 22.20783 13.83349) (xy 31.97033 13.83349) (xy 31.981048 14.855149)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "c7b4dac1-e5f3-4cd6-8964-41690308cd3a")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.22135 -18.155067) (xy 22.221351 -19.18897) (xy 31.983851 -19.18897) (xy 31.98385 -18.155067)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "3074b27c-f7be-43bf-8027-3cae38c5c916")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.227228 -25.771768) (xy 22.235058 -26.797557) (xy 31.997558 -26.797557) (xy 32 -25.769)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "a42aa48f-583f-425e-a2ee-9f90ae49b33c")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.227228 -20.701295) (xy 22.235058 -21.719252) (xy 31.997558 -21.719252) (xy 31.989728 -20.701295)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "4d9723b2-bf28-4708-a280-9fdcd6b0b59e")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.229243 -15.613718) (xy 22.229243 -16.647621) (xy 31.991743 -16.647621) (xy 31.991743 -15.613718)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "1f1a4d05-e0e2-48eb-8076-11d5b0af1704")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.230659 12.326781) (xy 22.22654 11.296525) (xy 31.98904 11.296525) (xy 31.993159 12.326781)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "439b3fa7-5eda-452d-9642-5f02fd5dded0")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.230659 17.394799) (xy 22.219244 16.378912) (xy 31.981744 16.378912) (xy 31.993159 17.394799)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "61f4eca1-6f10-4d46-82d6-24a922151ba6")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.232554 -28.310106) (xy 22.21593 -29.340791) (xy 31.97843 -29.340791) (xy 31.995054 -28.310106)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "51950bc5-fc3b-458a-99bd-4c0a417059d6")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.233959 2.168811) (xy 22.23911 1.134174) (xy 32.00161 1.134174) (xy 31.996459 2.168811)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "9da40829-914b-4153-968a-c8aee9c83e99")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.235174 9.775069) (xy 22.226541 8.767018) (xy 31.989041 8.767018) (xy 31.997674 9.775069)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "f46374a3-8125-4b9a-a7df-19d355157d92")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.236086 -10.536042) (xy 22.239194 -11.562099) (xy 32.001694 -11.562099) (xy 31.998586 -10.536042)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "e5a850e3-77d7-4c17-aa76-5485ad93c766")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.236838 -0.371471) (xy 22.236838 -1.402058) (xy 31.999338 -1.402058) (xy 31.999338 -0.371471)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "06a4ee2b-aec6-4bb7-ace5-04d85b30cd61")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.241713 -13.082332) (xy 22.254199 -14.103579) (xy 32.016699 -14.103579) (xy 32.004213 -13.082332)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "c801614f-7a9f-4b03-b052-9b7def1e5e94")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.24376 -7.999999) (xy 22.228245 -9.021821) (xy 31.990745 -9.021821) (xy 32.00626 -7.999999)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "03489b91-378e-40fa-9c1b-781c1c999218")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.249226 -2.914806) (xy 22.236838 -3.946324) (xy 31.999338 -3.946324) (xy 32.011726 -2.914806)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Mask")
+		(uuid "0d418d9f-b71f-4125-a29a-13b42bccdec8")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 21.971 20.701) (xy 21.971 -32.639) (xy 32.004 -32.639) (xy 32.004 20.701)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "1824bdfb-0b9b-4eea-8514-022a733002cf")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 21.971 20.701) (xy 21.9781 18.93575) (xy 31.9946 18.93575) (xy 31.9875 20.701)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "b4f43158-913e-400d-a5e6-307f38614eb9")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 21.972562 -30.853569) (xy 21.971 -32.639) (xy 31.9875 -32.639) (xy 31.989062 -30.853569)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "09978ca6-e908-4cea-b820-738ed93f9be1")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.204631 -5.449265) (xy 22.247574 -6.479853) (xy 32.010074 -6.479853) (xy 31.967131 -5.449265)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "937afceb-2d50-48bd-84c5-7f3982d93ea6")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.211385 -23.237958) (xy 22.242888 -24.264146) (xy 32.005388 -24.264146) (xy 31.999819 -23.236176)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "e60a0f1a-ceae-4366-bd42-d4a871b7439e")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.21446 -10.528835) (xy 22.228244 -11.551149) (xy 31.990744 -11.551149) (xy 31.97696 -10.528835)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "86e5256f-5aca-45a0-ad60-e352afb3ba94")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.218285 7.241819) (xy 22.222965 6.225605) (xy 31.985465 6.225605) (xy 31.980785 7.241819)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "0d24c81c-7cd9-443c-aa54-747d2e4df63c")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.219243 12.326781) (xy 22.255286 11.303711) (xy 32.017786 11.303711) (xy 31.981743 12.326781)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "a8107f74-0b2a-4b2f-82cb-419e14be6d76")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.224242 -28.310106) (xy 22.232554 -29.340791) (xy 31.995054 -29.340791) (xy 31.986742 -28.310106)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "d878e262-5546-40c1-bcc8-cbb096a426f8")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.229243 -15.613719) (xy 22.229242 -16.63973) (xy 31.991742 -16.63973) (xy 31.991743 -15.613719)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "4b723266-95b8-4fdc-8461-32cf00af0027")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.230658 17.394798) (xy 22.230658 16.378913) (xy 31.993158 16.378913) (xy 31.993158 17.394798)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "57f00441-b26a-47d6-a540-b3474e4cdc5d")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.231556 -13.092491) (xy 22.239194 -14.102376) (xy 32.001694 -14.102376) (xy 31.994056 -13.092491)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "574560cb-9eb2-4c5c-b371-3e18835078d3")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.233959 2.168811) (xy 22.234051 1.139233) (xy 31.996551 1.139233) (xy 31.996459 2.168811)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "31713122-b21c-4b81-a18d-0bcb0bc66e49")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.235058 -25.779598) (xy 22.235058 -26.797557) (xy 31.997558 -26.797557) (xy 31.997558 -25.779598)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "bb8a977b-423d-46b8-9461-955685584b1a")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.235058 -20.693463) (xy 22.242889 -21.727083) (xy 32.005389 -21.727083) (xy 31.997558 -20.693463)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "955ba355-33f4-4163-b348-0d8921ad9fd8")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.236838 -0.382206) (xy 22.236838 -1.402058) (xy 31.999338 -1.402058) (xy 31.999338 -0.382206)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "d263aa75-5220-4987-bfd3-1a55d458e3a0")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.237136 -18.155067) (xy 22.237136 -19.181078) (xy 31.999636 -19.181078) (xy 31.999636 -18.155067)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "f845993b-ea50-4a03-81c2-7faa88981186")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.237418 4.690019) (xy 22.233958 3.685986) (xy 31.996458 3.685986) (xy 31.999918 4.690019)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "984bd950-eb9b-4ab5-935b-2564592a69f1")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.239194 -7.99257) (xy 22.228244 -9.010872) (xy 31.990744 -9.010872) (xy 32.001694 -7.99257)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "1536f76e-ca75-4728-bb3e-145b4a903371")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.241579 14.870503) (xy 22.230659 13.844904) (xy 31.993159 13.844904) (xy 32.004079 14.870503)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "ba695d01-97e6-46c8-a597-5f5e8a0bbf54")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.247574 -2.915734) (xy 22.247574 -3.935588) (xy 32.010074 -3.935588) (xy 32.010074 -2.915734)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Cu")
+		(uuid "db439c2c-5a7f-41b1-8101-0633e4b7b661")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 22.252063 9.783514) (xy 22.233728 8.759831) (xy 31.996228 8.759831) (xy 32.014563 9.783514)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "B.Mask")
+		(uuid "ad8badbb-fa93-4d50-be63-0c87b39fa3ff")
+		(hatch edge 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 21.971 20.701) (xy 21.971 -32.639) (xy 32.004 -32.639) (xy 32.004 20.701)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,251 @@
+(footprint "BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CR2032 battery holder https://www.lcsc.com/datasheet/lcsc_datasheet_2203021630_MYOUNG-BS-07-A1BJ001_C2979167.pdf")
+	(tags "CR2032 BR2032 BatteryHolder Battery")
+	(property "Reference" "BT1"
+		(at -1.5 -4.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "86b4e57c-b503-4fbe-a6dd-98df2ec0943f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CR 2032"
+		(at 12.4 13 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "99dcff6b-23b9-4506-92d5-35519d88d9cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 12.4 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2969ac8-e019-4d36-83ea-90b3de12cbce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Single-cell battery"
+		(at 12.4 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "726bfc37-eb50-41f6-b424-fb7a57168c35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Device" "V"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b3efe5a-0905-4758-89ff-9d4ecd4041b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Type" "DC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f625a1fe-354b-4f3d-8908-ce61a3219d0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Pins" "1=+ 2=-"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7f86d22-1b61-4bed-b0e2-a18dd14b6a52")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.4 0)
+		(end 2.4 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5b8022bc-a512-428b-a257-d4d42788172f")
+	)
+	(fp_line
+		(start 1.9 -0.5)
+		(end 1.9 0.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f611a9ca-c09f-44e4-b9f0-6fd735ee149a")
+	)
+	(fp_arc
+		(start 0.900001 -3.1)
+		(mid 24.310499 0)
+		(end 0.900001 3.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "eaae67ae-28ad-4190-a280-c7c09788c2e9")
+	)
+	(fp_line
+		(start -2.85 -3.15)
+		(end 0.65 -3.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "911b023c-efd9-4a68-93ec-01184c98c2b5")
+	)
+	(fp_line
+		(start -2.85 3.15)
+		(end -2.85 -3.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6956d75d-50d9-479d-9a9a-4b9146d6e5d1")
+	)
+	(fp_line
+		(start 0.65 3.15)
+		(end -2.85 3.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4479de97-1a66-4ca5-b5f5-6ff9225d24be")
+	)
+	(fp_arc
+		(start 0.65 -3.15)
+		(mid 24.564907 0)
+		(end 0.65 3.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ad0564c5-17f0-420b-a4ba-bb7962abb8b7")
+	)
+	(fp_line
+		(start -2.6 -2.875)
+		(end -2.6 2.875)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ed398984-8da8-485e-b8f5-f4c5c57e8a7b")
+	)
+	(fp_line
+		(start -2.6 -2.875)
+		(end 1.15 -2.875)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f87774b6-b383-4cb1-bb49-4467d3f164b8")
+	)
+	(fp_line
+		(start -2.6 2.875)
+		(end 1.15 2.875)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "356feb24-9954-4170-9f4d-4dccaa6ad945")
+	)
+	(fp_circle
+		(center 12.4 0)
+		(end 24 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9d651ca4-1f65-4844-a3fe-91a9b1cd4f50")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 12.4 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b01ad371-11cd-427f-afe3-a0cdb1ffde6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 180)
+		(size 2 2)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "25dafccf-d20b-4c05-a13e-bd7446d9adaf")
+	)
+	(pad "2" thru_hole circle
+		(at 20.8 0 180)
+		(size 2 2)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f14aba76-906b-4492-a5d0-d64e616e281a")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Battery.3dshapes/BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

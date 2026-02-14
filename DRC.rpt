@@ -1,0 +1,18 @@
+** Drc report for CocoXT.kicad_pcb **
+** Created on 2026-01-16T18:55:51-0800 **
+
+** Found 0 DRC violations **
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.9400 mm, 67.3100 mm): Zone 'GND' [GND] on F.Cu and B.Cu, priority 2
+    @(192.9400 mm, 67.3100 mm): Zone 'GND' [GND] on F.Cu and B.Cu, priority 2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.9400 mm, 67.3100 mm): Zone 'GND' [GND] on F.Cu and B.Cu, priority 2
+    @(192.9400 mm, 67.3100 mm): Zone 'GND' [GND] on F.Cu and B.Cu, priority 2
+
+** Found 0 Footprint errors **
+
+** End of Report **
